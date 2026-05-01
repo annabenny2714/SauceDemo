@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="18" passed="18" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-28T22:33:28 IST" name="Suite" finished-at="2026-04-28T22:33:54 IST" duration-ms="25608">
+    <groups>
+    </groups>
+    <test started-at="2026-04-28T22:33:28 IST" name="Test" finished-at="2026-04-28T22:33:54 IST" duration-ms="25608">
+      <class name="testpkg.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testpkg.LoginTest@2a798d51]" started-at="2026-04-28T22:33:28 IST" name="setUp" finished-at="2026-04-28T22:33:37 IST" duration-ms="9135" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.LoginTest@2a798d51]" started-at="2026-04-28T22:33:39 IST" name="mthd" finished-at="2026-04-28T22:33:39 IST" duration-ms="64" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.LoginTest.validLoginTest(java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="validLoginTest(java.lang.String,java.lang.String)[pri:0, instance:testpkg.LoginTest@2a798d51]" started-at="2026-04-28T22:33:39 IST" name="validLoginTest" data-provider="loginData" finished-at="2026-04-28T22:33:40 IST" duration-ms="756" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.LoginTest@2a798d51]" started-at="2026-04-28T22:33:40 IST" name="browserclose" finished-at="2026-04-28T22:33:40 IST" duration-ms="15" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validLoginTest status=SUCCESS method=LoginTest.validLoginTest(java.lang.String,java.lang.String)[pri:0, instance:testpkg.LoginTest@2a798d51] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.LoginTest@2a798d51]" started-at="2026-04-28T22:33:40 IST" name="mthd" finished-at="2026-04-28T22:33:40 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.LoginTest.validLoginTest(java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="validLoginTest(java.lang.String,java.lang.String)[pri:0, instance:testpkg.LoginTest@2a798d51]" started-at="2026-04-28T22:33:40 IST" name="validLoginTest" data-provider="loginData" finished-at="2026-04-28T22:33:40 IST" duration-ms="542" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[locked_out_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.LoginTest@2a798d51]" started-at="2026-04-28T22:33:40 IST" name="browserclose" finished-at="2026-04-28T22:33:40 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validLoginTest status=SUCCESS method=LoginTest.validLoginTest(java.lang.String,java.lang.String)[pri:0, instance:testpkg.LoginTest@2a798d51] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.LoginTest@2a798d51]" started-at="2026-04-28T22:33:40 IST" name="mthd" finished-at="2026-04-28T22:33:40 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.LoginTest.loginTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="loginTest()[pri:1, instance:testpkg.LoginTest@2a798d51]" started-at="2026-04-28T22:33:40 IST" name="loginTest" finished-at="2026-04-28T22:33:41 IST" duration-ms="389" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.LoginTest@2a798d51]" started-at="2026-04-28T22:33:41 IST" name="browserclose" finished-at="2026-04-28T22:33:41 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginTest.loginTest()[pri:1, instance:testpkg.LoginTest@2a798d51] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testpkg.LoginTest@2a798d51]" started-at="2026-04-28T22:33:52 IST" name="teardown" finished-at="2026-04-28T22:33:54 IST" duration-ms="1359" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testpkg.LoginTest -->
+      <class name="testpkg.CheckOutTest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.CheckOutTest@6c64cb25]" started-at="2026-04-28T22:33:51 IST" name="mthd" finished-at="2026-04-28T22:33:51 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.CheckOutTest.verifyCheckoutText()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyCheckoutText()[pri:1, instance:testpkg.CheckOutTest@6c64cb25]" started-at="2026-04-28T22:33:51 IST" name="verifyCheckoutText" finished-at="2026-04-28T22:33:51 IST" duration-ms="90" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutText -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.CheckOutTest@6c64cb25]" started-at="2026-04-28T22:33:51 IST" name="browserclose" finished-at="2026-04-28T22:33:51 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyCheckoutText status=SUCCESS method=CheckOutTest.verifyCheckoutText()[pri:1, instance:testpkg.CheckOutTest@6c64cb25] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.CheckOutTest@6c64cb25]" started-at="2026-04-28T22:33:51 IST" name="mthd" finished-at="2026-04-28T22:33:51 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.CheckOutTest.fillForm()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="fillForm()[pri:2, instance:testpkg.CheckOutTest@6c64cb25]" started-at="2026-04-28T22:33:51 IST" name="fillForm" finished-at="2026-04-28T22:33:52 IST" duration-ms="995" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillForm -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.CheckOutTest@6c64cb25]" started-at="2026-04-28T22:33:52 IST" name="browserclose" finished-at="2026-04-28T22:33:52 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=fillForm status=SUCCESS method=CheckOutTest.fillForm()[pri:2, instance:testpkg.CheckOutTest@6c64cb25] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.CheckOutTest@6c64cb25]" started-at="2026-04-28T22:33:52 IST" name="mthd" finished-at="2026-04-28T22:33:52 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.CheckOutTest.continueClick()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="continueClick()[pri:3, instance:testpkg.CheckOutTest@6c64cb25]" started-at="2026-04-28T22:33:52 IST" name="continueClick" finished-at="2026-04-28T22:33:52 IST" duration-ms="235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- continueClick -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.CheckOutTest@6c64cb25]" started-at="2026-04-28T22:33:52 IST" name="browserclose" finished-at="2026-04-28T22:33:52 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=continueClick status=SUCCESS method=CheckOutTest.continueClick()[pri:3, instance:testpkg.CheckOutTest@6c64cb25] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.CheckOutTest@6c64cb25]" started-at="2026-04-28T22:33:52 IST" name="mthd" finished-at="2026-04-28T22:33:52 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.CheckOutTest.FinishClick()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="FinishClick()[pri:4, instance:testpkg.CheckOutTest@6c64cb25]" started-at="2026-04-28T22:33:52 IST" name="FinishClick" finished-at="2026-04-28T22:33:52 IST" duration-ms="119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FinishClick -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.CheckOutTest@6c64cb25]" started-at="2026-04-28T22:33:52 IST" name="browserclose" finished-at="2026-04-28T22:33:52 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=FinishClick status=SUCCESS method=CheckOutTest.FinishClick()[pri:4, instance:testpkg.CheckOutTest@6c64cb25] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- testpkg.CheckOutTest -->
+      <class name="testpkg.HomeTest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:41 IST" name="mthd" finished-at="2026-04-28T22:33:41 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.HomeTest.hometest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="hometest()[pri:1, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:41 IST" name="hometest" finished-at="2026-04-28T22:33:41 IST" duration-ms="41" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- hometest -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:41 IST" name="mthd" finished-at="2026-04-28T22:33:41 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.HomeTest.linkcounttest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:41 IST" name="browserclose" finished-at="2026-04-28T22:33:41 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=hometest status=SUCCESS method=HomeTest.hometest()[pri:1, instance:testpkg.HomeTest@dd8ba08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="linkcounttest()[pri:2, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:41 IST" name="linkcounttest" finished-at="2026-04-28T22:33:41 IST" duration-ms="26" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- linkcounttest -->
+        <test-method signature="changeFilterTest()[pri:3, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:41 IST" name="changeFilterTest" finished-at="2026-04-28T22:33:41 IST" duration-ms="274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- changeFilterTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:41 IST" name="browserclose" finished-at="2026-04-28T22:33:41 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=linkcounttest status=SUCCESS method=HomeTest.linkcounttest()[pri:2, instance:testpkg.HomeTest@dd8ba08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:41 IST" name="mthd" finished-at="2026-04-28T22:33:41 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.HomeTest.changeFilterTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:41 IST" name="browserclose" finished-at="2026-04-28T22:33:41 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=changeFilterTest status=SUCCESS method=HomeTest.changeFilterTest()[pri:3, instance:testpkg.HomeTest@dd8ba08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:41 IST" name="mthd" finished-at="2026-04-28T22:33:41 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.HomeTest.AddtoCartText()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="AddtoCartText()[pri:4, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:41 IST" name="AddtoCartText" finished-at="2026-04-28T22:33:41 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddtoCartText -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:41 IST" name="browserclose" finished-at="2026-04-28T22:33:41 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=AddtoCartText status=SUCCESS method=HomeTest.AddtoCartText()[pri:4, instance:testpkg.HomeTest@dd8ba08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="AddtoCartbuttonenabled()[pri:5, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:41 IST" name="AddtoCartbuttonenabled" finished-at="2026-04-28T22:33:44 IST" duration-ms="3089" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddtoCartbuttonenabled -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:41 IST" name="mthd" finished-at="2026-04-28T22:33:41 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.HomeTest.AddtoCartbuttonenabled() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="AddtoCartbuttonclick()[pri:6, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:44 IST" name="AddtoCartbuttonclick" finished-at="2026-04-28T22:33:44 IST" duration-ms="96" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddtoCartbuttonclick -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:44 IST" name="mthd" finished-at="2026-04-28T22:33:44 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.HomeTest.AddtoCartbuttonclick()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:44 IST" name="browserclose" finished-at="2026-04-28T22:33:44 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=AddtoCartbuttonenabled status=SUCCESS method=HomeTest.AddtoCartbuttonenabled()[pri:5, instance:testpkg.HomeTest@dd8ba08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:44 IST" name="browserclose" finished-at="2026-04-28T22:33:44 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=AddtoCartbuttonclick status=SUCCESS method=HomeTest.AddtoCartbuttonclick()[pri:6, instance:testpkg.HomeTest@dd8ba08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:44 IST" name="mthd" finished-at="2026-04-28T22:33:44 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.HomeTest.CartIcon()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="CartIcon()[pri:7, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:44 IST" name="CartIcon" finished-at="2026-04-28T22:33:44 IST" duration-ms="111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CartIcon -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.HomeTest@dd8ba08]" started-at="2026-04-28T22:33:44 IST" name="browserclose" finished-at="2026-04-28T22:33:44 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=CartIcon status=SUCCESS method=HomeTest.CartIcon()[pri:7, instance:testpkg.HomeTest@dd8ba08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- testpkg.HomeTest -->
+      <class name="testpkg.CartTest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.CartTest@245b4bdc]" started-at="2026-04-28T22:33:44 IST" name="mthd" finished-at="2026-04-28T22:33:44 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.CartTest.verifyYourCartText()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyYourCartText()[pri:1, instance:testpkg.CartTest@245b4bdc]" started-at="2026-04-28T22:33:44 IST" name="verifyYourCartText" finished-at="2026-04-28T22:33:44 IST" duration-ms="39" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyYourCartText -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.CartTest@245b4bdc]" started-at="2026-04-28T22:33:44 IST" name="mthd" finished-at="2026-04-28T22:33:44 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.CartTest.verifybuttontext() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.CartTest@245b4bdc]" started-at="2026-04-28T22:33:44 IST" name="browserclose" finished-at="2026-04-28T22:33:44 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyYourCartText status=SUCCESS method=CartTest.verifyYourCartText()[pri:1, instance:testpkg.CartTest@245b4bdc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="verifybuttontext()[pri:2, instance:testpkg.CartTest@245b4bdc]" started-at="2026-04-28T22:33:44 IST" name="verifybuttontext" finished-at="2026-04-28T22:33:48 IST" duration-ms="3040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifybuttontext -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.CartTest@245b4bdc]" started-at="2026-04-28T22:33:48 IST" name="browserclose" finished-at="2026-04-28T22:33:48 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifybuttontext status=SUCCESS method=CartTest.verifybuttontext()[pri:2, instance:testpkg.CartTest@245b4bdc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.CartTest@245b4bdc]" started-at="2026-04-28T22:33:48 IST" name="mthd" finished-at="2026-04-28T22:33:48 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.CartTest.verifyContinueSB() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyContinueSB()[pri:3, instance:testpkg.CartTest@245b4bdc]" started-at="2026-04-28T22:33:48 IST" name="verifyContinueSB" finished-at="2026-04-28T22:33:51 IST" duration-ms="3086" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyContinueSB -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.CartTest@245b4bdc]" started-at="2026-04-28T22:33:51 IST" name="browserclose" finished-at="2026-04-28T22:33:51 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyContinueSB status=SUCCESS method=CartTest.verifyContinueSB()[pri:3, instance:testpkg.CartTest@245b4bdc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.CartTest@245b4bdc]" started-at="2026-04-28T22:33:51 IST" name="mthd" finished-at="2026-04-28T22:33:51 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.CartTest.clickCheckout()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="clickCheckout()[pri:4, instance:testpkg.CartTest@245b4bdc]" started-at="2026-04-28T22:33:51 IST" name="clickCheckout" finished-at="2026-04-28T22:33:51 IST" duration-ms="257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickCheckout -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.CartTest@245b4bdc]" started-at="2026-04-28T22:33:51 IST" name="browserclose" finished-at="2026-04-28T22:33:51 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clickCheckout status=SUCCESS method=CartTest.clickCheckout()[pri:4, instance:testpkg.CartTest@245b4bdc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- testpkg.CartTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="testpkg.HomeTest">
+        <methods>
+          <include name="mthd"/>
+          <include name="hometest"/>
+          <include name="AddtoCartbuttonclick"/>
+          <include name="CartIcon"/>
+          <include name="teardown"/>
+          <include name="changeFilterTest"/>
+          <include name="setUp"/>
+          <include name="AddtoCartText"/>
+          <include name="AddtoCartbuttonenabled"/>
+          <include name="linkcounttest"/>
+          <include name="browserclose"/>
+        </methods>
+      </class> <!-- testpkg.HomeTest -->
+      <class name="testpkg.LoginTest">
+        <methods>
+          <include name="mthd"/>
+          <include name="teardown"/>
+          <include name="validLoginTest"/>
+          <include name="loginTest"/>
+          <include name="setUp"/>
+          <include name="browserclose"/>
+        </methods>
+      </class> <!-- testpkg.LoginTest -->
+      <class name="testpkg.CheckOutTest">
+        <methods>
+          <include name="mthd"/>
+          <include name="fillForm"/>
+          <include name="teardown"/>
+          <include name="FinishClick"/>
+          <include name="continueClick"/>
+          <include name="setUp"/>
+          <include name="verifyCheckoutText"/>
+          <include name="browserclose"/>
+        </methods>
+      </class> <!-- testpkg.CheckOutTest -->
+      <class name="testpkg.CartTest">
+        <methods>
+          <include name="mthd"/>
+          <include name="teardown"/>
+          <include name="verifyYourCartText"/>
+          <include name="clickCheckout"/>
+          <include name="setUp"/>
+          <include name="browserclose"/>
+          <include name="verifybuttontext"/>
+          <include name="verifyContinueSB"/>
+        </methods>
+      </class> <!-- testpkg.CartTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
